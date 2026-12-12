@@ -1,0 +1,55 @@
+{
+  "source_sha256": "a89644229f83a76d8e6b5d98b6325974216979e0a03014024599fe32fc284bf3",
+  "source_size": [
+    533,
+    400
+  ],
+  "output_size": [
+    240,
+    240
+  ],
+  "pixels_sha256": "3bd4b8a418883eea53c66e2f6759fca4b569fab19d3a5e9191d97941604db794",
+  "palette_rgb": [
+    [
+      0,
+      0,
+      0
+    ],
+    [
+      255,
+      255,
+      255
+    ],
+    [
+      255,
+      0,
+      0
+    ],
+    [
+      255,
+      255,
+      0
+    ],
+    [
+      0,
+      160,
+      64
+    ],
+    [
+      0,
+      80,
+      255
+    ]
+  ],
+  "color_counts": {
+    "0": 5154,
+    "1": 31677,
+    "2": 6254,
+    "3": 528,
+    "5": 9249,
+    "7": 4738
+  },
+  "method": "user-designated sample photo; saturation 1.0 -> aspect-preserving fit with white letterbox -> fixed six-color Floyd-Steinberg; visual approval pending",
+  "panel_color_calibration": false,
+  "orientation": "normal top-left row-major; transport owns scan correction"
+}

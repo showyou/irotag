@@ -1,0 +1,1 @@
+<?xml version="1.0" encoding="utf-8"?><resources><string name="experimental_command" translatable="false">00 D1 00 00 00</string><string name="include_uid">UID項目もコピー／エクスポートに含める（既定OFF）</string><string name="tx_result">TX: %1$s\n%2$s</string><string name="tx_error">TX: %1$s\n%2$s\n切断しました。一度離して再検出してください。</string></resources>

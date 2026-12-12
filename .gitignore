@@ -1,0 +1,23 @@
+/.tools/
+/.gradle/
+/.gradle-user-home/
+/local.properties
+/**/build/
+*.iml
+/.idea/
+*.jks
+*.keystore
+/verification/*.apk
+
+# Private NFC observations and downloaded third-party research snapshots
+/research/private/
+/research/sources/
+__pycache__/
+
+# Generated output and private research
+/verification/
+/research/
+.env
+.env.*
+*.pem
+*.key

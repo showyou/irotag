@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item type="id" name="image_icon" />
+    <item type="id" name="image_calibration" />
+    <item type="id" name="image_portrait" />
+    <item type="id" name="image_local" />
+    <string name="poc_stop">停止: %1$s\nタグを離してください。表示は未確認。</string>
+    <string name="local_image_label">端末PNG #%1$d</string>
+    <string name="local_image_choice">端末PNG #%1$d（取込済み）</string>
+    <string name="local_image_summary">転送候補：%1$s。240×240・6色。実機の発色はプレビューと異なる場合があります。</string>
+    <string name="local_image_error">取込み失敗：%1$s 前の選択は変更していません。</string>
+    <string name="local_image_not_loaded">端末PNG（未取込）</string>
+    <string name="local_image_picker_unavailable">画像選択画面を開けません。前の選択は変更していません。</string>
+    <string name="local_image_cancelled">画像選択をキャンセルしました。前の選択は変更していません。</string>
+    <string name="local_image_recreated">画面の再生成で画像選択を中止しました。PNGを選び直してください。</string>
+    <string name="local_image_provider_unsupported">この画像の選択元には対応していません。端末内のPNGを選んでください。</string>
+    <string name="local_image_processing">処理中のため画像を変更しませんでした。終了後に選び直してください。</string>
+    <string name="local_image_loading">PNGを検証しています。画像の選択だけでは送信しません。</string>
+    <string name="local_image_loaded">取込み成功。下のプレビューを確認してください。まだNFC送信していません。</string>
+    <string name="local_image_read_error">画像を読み込めません。選択元・読取り許可・ファイルの状態を確認してください。</string>
+    <string name="local_image_palette">対応RGB：黒 #000000、白 #FFFFFF、赤 #FF0000、黄 #FFFF00、緑 #00FF00 または #00A040、青 #0000FF または #0050FF。使う色はこの一部だけでも構いません。</string>
+    <item type="id" name="edit_crop" />
+    <item type="id" name="edit_fit" />
+    <item type="id" name="edit_stretch" />
+    <string name="editor_title">画像編集・任意6色減色</string>
+    <string name="editor_reopen">取り込んだ元画像を再編集</string>
+    <string name="editor_input_conditions">不透明な静止PNG、8 MiB以下、各辺8192以下・合計4,194,304画素以下。編集後240×240。減色は初期OFF、一般色のPNGでは必要時にON。JPEG・透過・16bit/chは未対応。回転・再起動で選択は解除されます。</string>
+    <string name="editor_dimensions">元画像 %1$d×%2$d → 出力240×240</string>
+    <string name="editor_instructions">切り抜き：白枠をドラッグで移動、スライダーで拡大（1〜8倍）。下が転送する画像です。「この画像を使う」だけではNFC送信しません。キャンセルは前の選択を維持します。</string>
+    <string name="editor_crop">正方形に切り抜く（比率維持）</string>
+    <string name="editor_fit">全体を収める（比率維持・白い余白）</string>
+    <string name="editor_stretch">全面に合わせる（縦横比変更）</string>
+    <string name="editor_crop_accessibility">切り抜き範囲。ドラッグまたは方向キーで移動。</string>
+    <string name="editor_preview">編集後240×240の転送画像プレビュー</string>
+    <string name="editor_region">切り抜き座標 x=%1$d y=%2$d、一辺%3$dピクセル</string>
+    <string name="editor_reset">切り抜きを中央・等倍に戻す</string>
+    <string name="editor_cancel">キャンセル</string>
+    <string name="editor_apply">この画像を使う（まだ送信しない）</string>
+    <string name="editor_open_error">編集画面を開けませんでした。</string>
+    <string name="editor_cancelled">編集をキャンセルしました。前の選択は変更していません。</string>
+    <string name="editor_preview_memory_error">プレビュー用メモリが不足しています。採用は停止しました。前の採用画像は変更していません。小さな画像でやり直してください。</string>
+    <string name="editor_preview_error">プレビューを更新できません。採用は停止しました。前の採用画像は変更していません。</string>
+    <string name="quantization_enable">6色に減色する（必要な画像だけON）</string>
+    <string name="quantization_enable_dither">ディザで中間色を近似する（任意）</string>
+    <string name="quantization_help">減色・ディザは新しい画像では初期OFF。OFFは6色PNGを近似せず維持し、対応色以外を含む画像は採用できません。ONは黒・白・赤・黄・緑・青へ変換。ディザは粒状感や肌の赤い粒が出ることがあるため、必要時だけ使ってください。元画像は変更しません。再編集ではこの画像で採用した設定を復元します。</string>
+    <string name="quantization_off">減色OFF：対応6色を近似しません。</string>
+    <string name="quantization_nearest">減色ON：6色・ディザなし。</string>
+    <string name="quantization_dither">減色ON：6色・Floyd–Steinbergディザあり。</string>
+    <string name="editor_waiting_foreground">PNGの取込みが完了しました。画面へ戻り、通信などの待機が終わると編集を開きます。前の採用画像は変更していません。</string>
+    <string name="transfer_confirm_memory_error">転送確認用の画像を準備するメモリが不足しています。転送していません。前の採用画像は変更していません。</string>
+</resources>
